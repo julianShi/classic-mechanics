@@ -1,0 +1,13 @@
+# Cursor indexing ignore file
+# Only index the knowledge folder for AI assistance
+
+# Ignore common development files
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.DS_Store
+
+# Keep knowledge folder indexed (no exclusion needed)
+# knowledge/ - this will be indexed by default
